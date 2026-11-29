@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ошибки LG: расшифровка и ремонт</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(180deg, #1a0b10 0%, #2d1218 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .container { max-width: 600px; width: 100%; }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .header { text-align: center; margin-bottom: 30px; animation: slideUp 0.6s ease-out; }
+        .header h1 { font-size: 28px; font-weight: 800; background: linear-gradient(90deg, #f43f5e, #fb7185); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
+        .header p { color: #fda4af; font-size: 16px; opacity: 0.8; }
+        
+        .card {
+            background: rgba(45, 18, 24, 0.8);
+            border: 1px solid rgba(244, 63, 94, 0.2);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            animation: slideUp 0.8s ease-out backwards;
+        }
+        .card:nth-child(1) { animation-delay: 0.1s; }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.3s; }
+        
+        .card h2 { font-size: 20px; color: #fff1f2; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .card p { color: #fecdd3; font-size: 15px; }
+        .emoji { font-size: 24px; }
+        
+        .btn-container { text-align: center; margin: 40px 0; animation: slideUp 1s ease-out 0.4s backwards; }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #e11d48, #be123c);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            box-shadow: 0 0 20px rgba(225, 29, 72, 0.5), 0 0 40px rgba(190, 18, 60, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn::after {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 60%);
+            opacity: 0; transition: opacity 0.3s;
+        }
+        .btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 0 30px rgba(225, 29, 72, 0.8), 0 0 60px rgba(190, 18, 60, 0.5); }
+        .btn:hover::after { opacity: 1; }
+        
+        .nav-links { display: flex; gap: 15px; justify-content: center; margin-top: 20px; animation: slideUp 1s ease-out 0.6s backwards; }
+        .nav-links a { color: #fda4af; text-decoration: none; font-size: 14px; padding: 8px 16px; border-radius: 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s; }
+        .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.1); }
+        
+        .seo-text { font-size: 12px; color: #881337; margin-top: 40px; text-align: justify; opacity: 0.7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💖 Ошибки LG</h1>
+            <p>Умная диагностика подскажет, что случилось</p>
+        </div>
+
+        <div class="card">
+            <h2><span class="emoji">💧</span> Код IE</h2>
+            <p>Ошибка набора воды. Машина не может набрать воду за отведенное время. Проверьте кран и напор в водопроводе — возможно, воду просто отключили.</p>
+        </div>
+        <div class="card">
+            <h2><span class="emoji">🌪️</span> Код OE</h2>
+            <p>Ошибка слива. Вода не уходит из бака. Очистите сливной фильтр и проверьте шланг на засор. Это самая частая причина «потопа» в машинке.</p>
+        </div>
+        <div class="card">
+            <h2><span class="emoji">👕</span> Код UE</h2>
+            <p>Дисбаланс белья. Вещи сбились в одну сторону. Откройте люк и равномерно распределите белье по барабану. LG любит порядок!</p>
+        </div>
+
+        <div class="btn-container">
+            <a href="https://master-romanrf.github.io/" class="btn">🔍 Открыть полный каталог</a>
+        </div>
+
+        <div class="nav-links">
+            <a href="../samsung-oshibki/">🔵 Ошибки Samsung</a>
+            <a href="../bosch-oshibki/">🟡 Ошибки Bosch</a>
+        </div>
+
+        <div class="seo-text">
+            Коды ошибок LG могут указывать на проблемы с подачей воды, сливом или электроникой. Если вы столкнулись с ошибкой IE, OE, UE или PE, наш каталог поможет найти решение. Мы описываем методы диагностики насоса, фильтра и датчиков. Правильная расшифровка кода экономит время и деньги на вызове мастера.
+        </div>
+    </div>
+</body>
+</html>
