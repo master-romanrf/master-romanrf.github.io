@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог ошибок бытовой техники</title>
+    <meta name="description" content="Полный каталог кодов ошибок стиральных машин. Расшифровка, причины и способы ремонта своими руками.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container { max-width: 600px; width: 100%; }
+        
+        /* Шапка */
+        .header { text-align: center; margin: 40px 0; }
+        .header h1 { 
+            font-size: 32px; 
+            font-weight: 800; 
+            background: linear-gradient(90deg, #38bdf8, #818cf8); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            margin-bottom: 10px; 
+        }
+        .header p { color: #94a3b8; font-size: 16px; }
+
+        /* Блок поиска (визуальный) */
+        .search-box {
+            background: #1e293b;
+            border-radius: 50px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            border: 1px solid #334155;
+        }
+        .search-box input {
+            background: none;
+            border: none;
+            color: white;
+            width: 100%;
+            font-size: 16px;
+            outline: none;
+        }
+        .search-box input::placeholder { color: #64748b; }
+
+        /* Сетка брендов */
+        .brand-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        .brand-card {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 20px;
+            text-decoration: none;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .brand-card:hover { transform: translateY(-3px); border-color: #38bdf8; }
+        .brand-card h2 { font-size: 18px; margin-bottom: 5px; }
+        .brand-card p { font-size: 14px; color: #94a3b8; }
+        .brand-card .icon { font-size: 32px; }
+
+        /* Блок SEO-ссылок (как вы просили) */
+        .seo-links {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .seo-links h3 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #e2e8f0;
+            margin-bottom: 15px;
+        }
+        .seo-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .seo-link-btn {
+            display: block;
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: 1px solid transparent;
+        }
+        .seo-link-btn:hover {
+            background: #334155;
+            color: #fff;
+            border-color: rgba(255,255,255,0.2);
+        }
+        .seo-link-btn span { margin-right: 8px; }
+
+        footer { margin-top: 40px; color: #475569; font-size: 14px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="header">
+            <h1>Каталог ошибок</h1>
+            <p>Быстрый поиск и расшифровка кодов неисправностей</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Введите код ошибки (например, 4E)...">
+        </div>
+
+        <!-- Основные разделы -->
+        <div class="brand-grid">
+            <a href="samsung-oshibki/" class="brand-card">
+                <div>
+                    <h2>Samsung</h2>
+                    <p>Ошибки 4E, 5E, UE и другие</p>
+                </div>
+                <div class="icon">🔵</div>
+            </a>
+            <a href="lg-oshibki/" class="brand-card">
+                <div>
+                    <h2>LG</h2>
+                    <p>Ошибки IE, OE, UE и другие</p>
+                </div>
+                <div class="icon">🔴</div>
+            </a>
+            <a href="bosch-oshibki/" class="brand-card">
+                <div>
+                    <h2>Bosch</h2>
+                    <p>Ошибки E18, F21, E17 и другие</p>
+                </div>
+                <div class="icon">🟡</div>
+            </a>
+        </div>
+
+        <!-- Блок перелинковки (тот, что вы просили добавить) -->
+        <div class="seo-links">
+            <h3>🔍 Популярные разделы</h3>
+            <div class="seo-grid">
+                <a href="samsung-oshibki/" class="seo-link-btn">
+                    <span>🫧</span> Ошибки стиральных машин Samsung
+                </a>
+                <a href="lg-oshibki/" class="seo-link-btn">
+                    <span>💖</span> Ошибки стиральных машин LG
+                </a>
+                <a href="bosch-oshibki/" class="seo-link-btn">
+                    <span>✨</span> Ошибки стиральных машин Bosch
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            © Каталог ошибок. Все права защищены.
+        </footer>
+    </div>
+</body>
+</html>
