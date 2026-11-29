@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ошибки Samsung: расшифровка и ремонт</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .container { max-width: 600px; width: 100%; }
+        
+        /* Анимация появления */
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .header { text-align: center; margin-bottom: 30px; animation: slideUp 0.6s ease-out; }
+        .header h1 { font-size: 28px; font-weight: 800; background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
+        .header p { color: #94a3b8; font-size: 16px; }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            animation: slideUp 0.8s ease-out backwards;
+        }
+        .card:nth-child(1) { animation-delay: 0.1s; }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.3s; }
+        
+        .card h2 { font-size: 20px; color: #e2e8f0; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .card p { color: #cbd5e1; font-size: 15px; }
+        .emoji { font-size: 24px; }
+        
+        /* Светящаяся кнопка */
+        .btn-container { text-align: center; margin: 40px 0; animation: slideUp 1s ease-out 0.4s backwards; }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #0ea5e9, #6366f1);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.5), 0 0 40px rgba(99, 102, 241, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn::after {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 60%);
+            opacity: 0; transition: opacity 0.3s;
+        }
+        .btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 0 30px rgba(14, 165, 233, 0.8), 0 0 60px rgba(99, 102, 241, 0.5); }
+        .btn:hover::after { opacity: 1; }
+        
+        .nav-links { display: flex; gap: 15px; justify-content: center; margin-top: 20px; animation: slideUp 1s ease-out 0.6s backwards; }
+        .nav-links a { color: #94a3b8; text-decoration: none; font-size: 14px; padding: 8px 16px; border-radius: 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s; }
+        .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.1); }
+        
+        .seo-text { font-size: 12px; color: #475569; margin-top: 40px; text-align: justify; opacity: 0.7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🫧 Ошибки Samsung</h1>
+            <p>Почему ваша машинка грустит и как её развеселить</p>
+        </div>
+
+        <div class="card">
+            <h2><span class="emoji">🌊</span> Код 4E (или E4)</h2>
+            <p>Машинка не может слить воду. 💧 Проверьте сливной фильтр внизу справа и убедитесь, что шланг не перекручен. Часто там прячутся монетки или пуговицы.</p>
+        </div>
+        <div class="card">
+            <h2><span class="emoji">🚰</span> Код 5E (или E5)</h2>
+            <p>Проблема с набором воды. Проверьте, открыт ли кран подачи воды, и нет ли засора в заливном шланге. Иногда достаточно просто открыть вентиль.</p>
+        </div>
+        <div class="card">
+            <h2><span class="emoji">🌀</span> Код UE</h2>
+            <p>Белье сбилось в ком. Остановите машину, расправьте вещи и включите отжим. Ваша техника просто просит равномерной загрузки!</p>
+        </div>
+
+        <div class="btn-container">
+            <a href="https://master-romanrf.github.io/" class="btn">🔍 Открыть полный каталог</a>
+        </div>
+
+        <div class="nav-links">
+            <a href="../lg-oshibki/">🔴 Ошибки LG</a>
+            <a href="../bosch-oshibki/">🟡 Ошибки Bosch</a>
+        </div>
+
+        <div class="seo-text">
+            В этом разделе собраны основные коды ошибок стиральных машин Samsung. Если вы видите код 4E, 5E, UE или любой другой, найдите его расшифровку в нашем полном каталоге. Мы расскажем, как проверить сливной насос, фильтр и электронику. Ремонт своими руками возможен, если проблема не в плате управления.
+        </div>
+    </div>
+</body>
+</html>
