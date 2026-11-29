@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PostMaster | Каталог ошибок</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .container { max-width: 600px; width: 100%; }
+        
+        /* Стили для панели (как в начале) */
+        .panel {
+            background: #1e1e1e;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .panel h2 { margin-top: 0; color: #e0e0e0; font-size: 20px; margin-bottom: 20px; }
+        .input-group { margin-bottom: 15px; }
+        .input-group label { display: block; font-size: 14px; color: #94a3b8; margin-bottom: 5px; }
+        .input-group input {
+            width: 100%;
+            background: #121212;
+            border: 1px solid #333;
+            color: #fff;
+            padding: 12px;
+            border-radius: 10px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        .input-group input:focus { outline: none; border-color: #7B61FF; }
+        
+        .btn-publish {
+            width: 100%;
+            background: linear-gradient(135deg, #8A2BE2, #4B0082);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: transform 0.2s;
+        }
+        .btn-publish:active { transform: scale(0.98); }
+        
+        /* Стили для блока ссылок на лендинги */
+        .seo-links {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+        }
+        .seo-links h3 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #e2e8f0;
+            margin-bottom: 15px;
+        }
+        .seo-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .seo-link-btn {
+            display: block;
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: 1px solid transparent;
+        }
+        .seo-link-btn:hover {
+            background: #334155;
+            color: #fff;
+            border-color: rgba(255,255,255,0.2);
+        }
+        .seo-link-btn span { margin-right: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- Ваша панель для публикации -->
+        <div class="panel">
+            <h2>Настройки API</h2>
+            
+            <div class="input-group">
+                <label>MAX TOKEN</label>
+                <input type="password" placeholder="Введите токен...">
+            </div>
+            <div class="input-group">
+                <label>MAX CHAT ID</label>
+                <input type="text" placeholder="-78250247791908">
+            </div>
+            
+            <button class="btn-publish">Опубликовать</button>
+        </div>
+
+        <!-- Блок с полезными ссылками (SEO-перелинковка) -->
+        <div class="seo-links">
+            <h3>🔍 Популярные разделы каталога</h3>
+            <div class="seo-grid">
+                <a href="samsung-oshibki/" class="seo-link-btn">
+                    <span>🫧</span> Ошибки стиральных машин Samsung
+                </a>
+                <a href="lg-oshibki/" class="seo-link-btn">
+                    <span>💖</span> Ошибки стиральных машин LG
+                </a>
+                <a href="bosch-oshibki/" class="seo-link-btn">
+                    <span>✨</span> Ошибки стиральных машин Bosch
+                </a>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
